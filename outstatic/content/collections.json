@@ -1,0 +1,8 @@
+[
+  {
+    "title": "Blog Posts Collection",
+    "slug": "posts",
+    "path": "src/content/posts",
+    "parent": null
+  }
+]

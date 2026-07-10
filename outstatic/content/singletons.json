@@ -1,0 +1,10 @@
+[
+  {
+    "title": "About",
+    "slug": "about",
+    "path": "src/content/about/about.md",
+    "directory": "src/content/about",
+    "publishedAt": "1970-01-01T00:00:00.000Z",
+    "status": "draft"
+  }
+]
